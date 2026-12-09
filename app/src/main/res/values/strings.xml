@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Void</string>
+    <string name="sc_thought">Thought</string>
+    <string name="sc_idea">Idea</string>
+    <string name="sc_plan">Plan</string>
+    <string name="sc_brainstorm">Brainstorm</string>
+    <string name="sc_long">New entry</string>
+</resources>

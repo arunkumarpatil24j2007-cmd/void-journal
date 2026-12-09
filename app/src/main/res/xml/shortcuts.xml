@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="thought" android:enabled="true" android:icon="@drawable/ic_shortcut_new"
+        android:shortcutShortLabel="@string/sc_thought" android:shortcutLongLabel="@string/sc_long">
+        <intent android:action="app.voidjournal.NEW" android:targetPackage="app.voidjournal"
+            android:targetClass="app.voidjournal.MainActivity">
+            <extra android:name="mode" android:value="THOUGHT" />
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="idea" android:enabled="true" android:icon="@drawable/ic_shortcut_new"
+        android:shortcutShortLabel="@string/sc_idea" android:shortcutLongLabel="@string/sc_idea">
+        <intent android:action="app.voidjournal.NEW" android:targetPackage="app.voidjournal"
+            android:targetClass="app.voidjournal.MainActivity">
+            <extra android:name="mode" android:value="IDEA" />
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="plan" android:enabled="true" android:icon="@drawable/ic_shortcut_new"
+        android:shortcutShortLabel="@string/sc_plan" android:shortcutLongLabel="@string/sc_plan">
+        <intent android:action="app.voidjournal.NEW" android:targetPackage="app.voidjournal"
+            android:targetClass="app.voidjournal.MainActivity">
+            <extra android:name="mode" android:value="PLAN" />
+        </intent>
+    </shortcut>
+    <shortcut android:shortcutId="brainstorm" android:enabled="true" android:icon="@drawable/ic_shortcut_new"
+        android:shortcutShortLabel="@string/sc_brainstorm" android:shortcutLongLabel="@string/sc_brainstorm">
+        <intent android:action="app.voidjournal.NEW" android:targetPackage="app.voidjournal"
+            android:targetClass="app.voidjournal.MainActivity">
+            <extra android:name="mode" android:value="BRAINSTORM" />
+        </intent>
+    </shortcut>
+</shortcuts>
